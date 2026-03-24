@@ -35,5 +35,5 @@ The project is organized according to the research pipeline: from raw data extra
 ---
 
 ## 👥 Authors & Acknowledgments
-* **Lead Researchers:** Zina Gao, Valeria Francalanza, Marko Põldma
+* **Authors:** Zina Gao, Valeria Francalanza, Marko Põldma
 * **Institution:** University of Amsterdam
