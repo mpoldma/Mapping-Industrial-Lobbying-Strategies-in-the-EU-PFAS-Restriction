@@ -17,7 +17,7 @@ The project is organized according to the research pipeline: from raw data extra
 * **01_variable_encoding.ipynb**: Generation of dummy variables and structural cleaning.
 
 ### [02_classification](./02_classification)
-**Objective:** The "Two-Track" analysis of stakeholder stance and technical requests.
+**Objective:** The "Two-Track" analysis of stakeholder stance and exemption requests.
 * **stance_classification/**: Scripts for zero-shot and few-shot prompting to determine if a stakeholder supports or opposes the restriction.
 * **sector_classification/**: Mapping stakeholders to NACE sectors and sub-sectors to enable cross-sectoral analysis.
 
